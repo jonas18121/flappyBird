@@ -1,0 +1,53 @@
+# ============ UNITY ============
+
+# Dossiers générés automatiquement
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# Fichiers générés automatiquement
+sysinfo.txt
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.DS_Store
+*.csproj
+*.sln
+*.vcxproj*
+*.db
+*.meta
+*.pidb.meta
+
+# IDE / outils
+.vscode/
+.idea/
+.gradle/
+*.tmp
+*.bak
+
+# Cache de Unity Collaborate
+.collab/
+
+# Builds
+*.apk
+*.aab
+*.exe
+*.app
+*.xcodeproj
+*.xcworkspace
+
+# ============ FIN ============ 
